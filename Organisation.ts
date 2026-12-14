@@ -50,6 +50,7 @@ export const customInvoiceAllowedValuePaths = [
   "paymentInstructions",
   "note",
   "description",
+  "sku",
   "quantity",
   "unitPrice",
   "total",
@@ -103,6 +104,7 @@ export const settingsResult = z
     country: z.string().optional().nullable(),
     logo: z.string().optional().nullable(),
     templateType: templateTypes,
+    showSku: z.boolean().optional(),
     customHtml: z.string().max(customInvoiceHtmlMaxLength).optional().nullable(),
   })
   .optional()
