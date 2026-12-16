@@ -105,6 +105,8 @@ export const settingsResult = z
     logo: z.string().optional().nullable(),
     templateType: templateTypes,
     showSku: z.boolean().optional(),
+    fontSize: z.number().int().min(12).max(18).optional(),
+    spacing: z.enum(["compact", "standard", "relaxed"]).optional(),
     customHtml: z.string().max(customInvoiceHtmlMaxLength).optional().nullable(),
   })
   .optional()
